@@ -1,0 +1,25 @@
+{
+  "name": "blender_to_threejs",
+  "version": "1.0.0",
+  "description": "A Starter Project built to demonstrate loading a ThreeJS scene retrieved from ThreeJS.org/editor.",
+  "homepage": "https://github.com/ClassOutside/Blender_To_ThreeJS#readme",
+  "bugs": {
+    "url": "https://github.com/ClassOutside/Blender_To_ThreeJS/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ClassOutside/Blender_To_ThreeJS.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "three": "^0.153.0"
+  },
+  "devDependencies": {}
+}
