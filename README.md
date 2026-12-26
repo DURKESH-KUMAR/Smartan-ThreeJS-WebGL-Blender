@@ -1,46 +1,43 @@
-# 🧍‍♂️ Blender Animation Visualizer in Three.js
+# Blender Character Viewer (Three.js)
 
-This project is a **web-based 3D animation viewer** built using **Three.js**. It renders a virtual environment containing a **Blender-created character**, and performs animations dynamically by reading motion or pose data from a provided **JSON** or **CSV** file.
+> Shows an animated Blender character in the browser with Three.js, served by a small Express app.
 
----
+The page loads a glTF scene exported from Blender and plays all of its animations.
 
-## 🌐 Project Overview
+## Files
 
-- ✅ Built with **Three.js**
-- ✅ Integrates a **Blender-exported character** (.glTF / .glb)
-- ✅ Reads **CSV or JSON** data files to drive animation
-- ✅ Fully rendered and interactive 3D environment
-- ✅ Custom pose/motion mapping to skeleton/rig
+- `app.js` - Express server on port 3000
+- `index.html` - page with the 3D canvas
+- `public/src/main.js` - scene, camera, renderer and animation loop
+- `public/src/Helpers/ModelHelper.js` - glTF loading
+- `public/models/final.gltf` - the character
+- `public/models/animation_data.json` - animation data
+- `package.json` - dependencies
 
----
+## Getting started
 
-## 🎯 Key Features
+```bash
+git clone https://github.com/DURKESH-KUMAR/Smartan-ThreeJS-WebGL-Blender.git
+cd Smartan-ThreeJS-WebGL-Blender
+```
 
-- 🎮 **Interactive Web Viewer** – View the 3D scene and character in-browser
-- 📁 **Data-Driven Animation** – Upload CSV/JSON to animate the character
-- 🧍 **Blender Rig Support** – Character is fully rigged and imported from Blender
-- 📦 **GLTF/GLB Support** – Lightweight and efficient asset loading
-- 🧠 **Pose Mapping Engine** – Maps data points (e.g., joint positions or angles) to character bones
-- 🌐 **Responsive Design** – Works across modern browsers and devices
+You need Node.js.
+```bash
+npm install
+node app.js
+```
+Open `http://localhost:3000`.
 
----
+To use your own character, export it from Blender as glTF and replace `public/models/final.gltf`.
 
-## 🔧 Technologies Used
+## Notes
 
-- **Three.js** – 3D rendering library
-- **Blender** – For 3D modeling and rigging
-- **GLTF/GLB Loader** – To import Blender models into Three.js
-- **JavaScript** – Core scripting
-- **CSV/JSON Parsers** – To read and process motion data
-- **HTML/CSS** – For UI and layout
+The server exposes `node_modules` to the browser, which is fine for local use. Use a bundler such as Vite before deploying it.
 
----
+## Credits
 
-## 🚀 How It Works
+Based on the [Blender_To_ThreeJS](https://github.com/ClassOutside/Blender_To_ThreeJS) starter project by ClassOutside.
 
-1. The site loads a **Blender character model** exported in `.glb` or `.gltf` format.
-2. The user uploads a **JSON** or **CSV** file containing **pose/motion data** (e.g., keyframes, bone positions, or rotation values).
-3. The app parses the data and maps it to the corresponding bones of the 3D character.
-4. The character animates live in the virtual environment rendered via **Three.js**.
+## Author
 
----
+**Durkesh Kumar S** - [GitHub](https://github.com/DURKESH-KUMAR) | [LinkedIn](https://www.linkedin.com/in/durkeshkumar)
